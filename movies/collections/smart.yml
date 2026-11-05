@@ -62,7 +62,7 @@ collections:
       name: smart_no_schedule
       poster: coll-default
 
-  "📀Physical Media: Blu-Ray" :
+  "📀 Blu-Ray" :
     tmdb_list:
       - https://www.themoviedb.org/list/8539683-blu-ray-collection
     sort_title: "__+physical media: blu-ray"
@@ -75,7 +75,7 @@ collections:
       name: smart_no_schedule
       poster: coll-default
 
-  "📀Physical Media: DVD":
+  "📀 DVD":
     tmdb_list:
       - https://www.themoviedb.org/list/8578249-dvd-collection
     sort_title: "__+physical media: dvd"
@@ -88,7 +88,7 @@ collections:
       name: smart_no_schedule
       poster: coll-default
 
-  "📀Physical Media: Ultra HD":
+  "📀 Ultra HD":
     tmdb_list:
       - https://www.themoviedb.org/list/8641678-ultra-hd
     sort_title: "__+physical media: ultra had"
