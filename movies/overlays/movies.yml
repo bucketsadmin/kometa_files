@@ -16,21 +16,22 @@ overlays:
     plex_search:
       all:
         label:
-          - "📀Physical Media: DVD"
+          - "DVD"
         label.not:
-          - "📀Physical Media: Blu-Ray"
-          - "📀Physical Media: Ultra HD"
+          - "Blu-Ray"
+          - "Ultra HD"
 
-  blu_ray:
+  blu_ray: #only catch discs that are blu-ray, no other mediums
     overlay:
       name: blu_ray
       file: /assets/overlays/blu-ray.png
     plex_search:
       all:
         label:
-          - "📀Physical Media: Blu-Ray"
+          - "Blu-Ray"
         label.not:
-          - "📀Physical Media: Ultra HD"
+          - "Ultra-HD"
+          - "dvd"
 
   ultra_high_def:
     overlay:
@@ -39,7 +40,7 @@ overlays:
     plex_search:
       all:
         label:
-          - "📀Physical Media: Ultra HD"
+          - "Ultra-HD"
 
   #### manual configs
   horrible:
