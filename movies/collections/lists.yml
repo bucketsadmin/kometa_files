@@ -521,6 +521,7 @@ collections:
     sort_title: "__++Christmas"
     template:
       name: collection_no_schedule
+      poster: coll-christmas
 
   ################# Custom Collections
 
