@@ -352,6 +352,12 @@ collections:
       tmdb: 363369
       poster: coll-pacific
 
+  "The Sherlock Holmes Collection":
+    template:
+      name: tmdb_collection
+      tmdb: 102322
+      poster: coll-sherlock
+
   "Sonic Collection":
     template:
       name: tmdb_collection
