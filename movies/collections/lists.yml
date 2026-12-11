@@ -322,6 +322,12 @@ collections:
       tmdb: 119
       poster: coll-lotr
 
+  "The Matrix Collection":
+    template:
+      name: tmdb_collection
+      tmdb: 2344
+      poster: coll-matrix
+
   "Men in Black Collection":
     template:
       name: tmdb_collection
