@@ -2,9 +2,3 @@ metadata:
   ##########################################################################################################
   #### Movies
   ##########################################################################################################
-
-  207703: # Kingsman: The Secret Service (2015) Poster by Pejamas on MediUX. https://mediux.pro/sets/10697
-    url_poster: https://api.mediux.pro/assets/1229edb5-34dd-4ecd-badb-2cb4f12bbf16
-
-  324849: # The Lego Batman Movie (2017) Poster by RuviLev on MediUX. https://mediux.pro/sets/12328
-    url_poster: https://api.mediux.pro/assets/c28a71be-9a34-46c8-8c9e-5958be90c7d8
