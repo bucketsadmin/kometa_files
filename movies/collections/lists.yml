@@ -346,6 +346,12 @@ collections:
       tmdb: 108693
       poster: coll-vacation
 
+  "National Treasure Collection":
+    template:
+      name: tmdb_collection
+      tmdb: 52984
+      poster: coll-treasure
+
   "Pacific Rim Collection":
     template:
       name: tmdb_collection
