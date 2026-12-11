@@ -139,3 +139,38 @@ collections:
           - "Live"
         album_title:
           - "live"
+
+  "🎄Christmas 🎄":
+    summary: "It's the most wonderful time of the year..."
+    builder_level: album
+    schedule: range(11/25-01/07)
+    visible_home: range(11/25-01/07)
+    visible_shared: range(11/25-01/07)
+    delete_not_scheduled: true
+    sort_title: "__++Christmas"
+    name_mapping: coll-christmas
+    plex_search:
+      all:
+        artist_title.not:
+          - "anathallo"
+          - "miike snow"
+        any:
+          all:
+            album_genre:
+              - 'Christmas Music'
+              - 'Christmas Music/Close Harmony/Pop/Pop Rock'
+              - 'Christmas Music/Country'
+              - 'Christmas Music/Pop'
+              - 'Christmas Music/Pop/Pop Rock'
+              - 'Christmas Music/Rock'
+              - 'Christmas Music/Soul'
+              - 'Pop Christmas'
+          album_title:
+            - "holiday"
+            - "christmas"
+            - "snow"
+            - "sounds of the season"
+            - "deck the halls"
+            - "winter"
+          album_title.is:
+            - "december"

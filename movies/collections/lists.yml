@@ -504,11 +504,19 @@ collections:
       poster: coll-rankin
 
   "🎄Christmas 🎄":
-    mdblist_list:
-      url: https://mdblist.com/lists\n0t4u2c/complete-christmas-collection
+    plex_search:
+      any:
+        collection:
+          - "🎄A Rankin and Bass Christmas"
+        title:
+          - "christmas"
+          - "holiday"
+    floppy_list:
+      - url: https://lists.jjsimpson.xyz/list/18
+        sync_tags: false
     summary: "Christmas time is here..."
     sync_mode: append #(2!)
-    collection_order: custom
+#    collection_order: custom
     schedule: range(11/25-01/07)
     visible_home: range(11/25-01/07)
     visible_shared: range(11/25-01/07)
@@ -516,6 +524,7 @@ collections:
     sort_title: "__++Christmas"
     template:
       name: collection_no_schedule
+      poster: coll-christmas
 
   ################# Custom Collections
 
