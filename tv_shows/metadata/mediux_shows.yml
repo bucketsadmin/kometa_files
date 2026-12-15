@@ -3878,34 +3878,6 @@ metadata:
             url_poster: https://api.mediux.pro/assets/dbe81bcc-96b5-476d-acaa-cc822a7df088
           16:
             url_poster: https://api.mediux.pro/assets/be4b34cb-f1ea-4e34-b50e-e8bb8e7cdb1b
-  82230:  # TVDB id for The Middleman. Set by noonehere on MediUX. https://mediux.pro/sets/34296
-    seasons:
-      1:
-        episodes:
-          1:
-            url_poster: https://api.mediux.pro/assets/3ee82710-b19e-43d3-b36a-3531c96d81fe
-          2:
-            url_poster: https://api.mediux.pro/assets/239b7575-a04e-438e-bff2-2ff0b2e53396
-          3:
-            url_poster: https://api.mediux.pro/assets/f75b14c6-2898-41ec-b390-5d32cb5b4aff
-          4:
-            url_poster: https://api.mediux.pro/assets/6661b718-80b0-49f9-a6b5-cde33325cdb9
-          5:
-            url_poster: https://api.mediux.pro/assets/2cdffb45-9ec0-4d61-a7a9-5a90be397937
-          6:
-            url_poster: https://api.mediux.pro/assets/52f459df-7633-41de-962c-a0c12e0c5358
-          7:
-            url_poster: https://api.mediux.pro/assets/45cb2607-60dc-427b-b43d-055171593ba6
-          8:
-            url_poster: https://api.mediux.pro/assets/ef74bf48-6aed-4be0-8523-39d8c09364c6
-          9:
-            url_poster: https://api.mediux.pro/assets/cf9a49ea-2028-4d7c-80ac-dbe525f9e5b5
-          10:
-            url_poster: https://api.mediux.pro/assets/cdbe2a8f-a4e7-48cd-b21b-20e58b5a9a68
-          11:
-            url_poster: https://api.mediux.pro/assets/16e924c2-8131-42ee-93a2-c5ff0d4bb3cf
-          12:
-            url_poster: https://api.mediux.pro/assets/a7dee04c-7697-4ec1-bc1e-27a3075b25ff
   75853:  # TVDB id for Monty Python's Flying Circus. Set by cundallini on MediUX. https://mediux.pro/sets/30274
     # url_poster: https://api.mediux.pro/assets/85eba34c-151e-4e36-bb6f-c9bd654ad9f2
     url_background: https://api.mediux.pro/assets/720e0d2e-6003-4f52-ac2c-3a6aef4c26af
