@@ -1741,26 +1741,6 @@ metadata:
             url_poster: https://api.mediux.pro/assets/6386bd6e-85ad-4b2d-a736-399d244472f7
           6:
             url_poster: https://api.mediux.pro/assets/99498070-f4bc-4147-af2f-6d0382c13aaa
-  359180: # TVDB id for Country Music. Set by noonehere on MediUX. https://mediux.pro/sets/34188
-    seasons:
-      1:
-        episodes:
-          1:
-            url_poster: https://api.mediux.pro/assets/e537a2b7-cea5-40a5-995a-af0e9287f4cb
-          2:
-            url_poster: https://api.mediux.pro/assets/7745b7bb-1e89-4677-89df-b33fdab4700f
-          3:
-            url_poster: https://api.mediux.pro/assets/07be2bf3-33a2-46ec-a210-718b6b65af64
-          4:
-            url_poster: https://api.mediux.pro/assets/b96cc29e-4328-4b40-b984-b117c09cd626
-          5:
-            url_poster: https://api.mediux.pro/assets/1a5cde17-ec3b-4c8a-a916-86f523fe608a
-          6:
-            url_poster: https://api.mediux.pro/assets/46f9f702-7ec5-4fb2-9de4-2ffc9f3ffe60
-          7:
-            url_poster: https://api.mediux.pro/assets/bafc36a0-4588-47f2-a477-853d01b47d58
-          8:
-            url_poster: https://api.mediux.pro/assets/13ae148a-fc24-4a30-87b8-9421ab15612b
   422712: # TVDB id for Daredevil: Born Again. Set by willtong93 on MediUX. https://mediux.pro/sets/31179
     url_background: https://api.mediux.pro/assets/17d8d8ae-37c7-488b-b325-e1641600e609
     seasons:
