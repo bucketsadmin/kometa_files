@@ -2912,22 +2912,6 @@ metadata:
             url_poster: https://api.mediux.pro/assets/b0c96676-2c98-48c2-96ee-c4b4859da357
           10:
             url_poster: https://api.mediux.pro/assets/636edb5b-2c61-4ad1-9694-75df84975560
-  79554:  # TVDB id for Garth Marenghi's Darkplace. Set by noonehere on MediUX. https://mediux.pro/sets/34177
-    seasons:
-      1:
-        episodes:
-          1:
-            url_poster: https://api.mediux.pro/assets/5fddd5f0-51aa-46c7-937f-862719631fb5
-          2:
-            url_poster: https://api.mediux.pro/assets/164a66c6-ee34-45df-b4a6-d37086f2ae61
-          3:
-            url_poster: https://api.mediux.pro/assets/1a56e4ae-a23c-4223-8a18-b0f2859a448d
-          4:
-            url_poster: https://api.mediux.pro/assets/bad4ab24-9c4e-45ca-94d3-0e1b9bebc53b
-          5:
-            url_poster: https://api.mediux.pro/assets/91393df4-e063-46b2-b165-44c38538b971
-          6:
-            url_poster: https://api.mediux.pro/assets/bd2b7c0f-e93b-4d28-96d2-168cd9d8bd44
   79216:  # TVDB id for The IT Crowd. Set by NakedRoboticCore on MediUX. https://mediux.pro/sets/32813
     # TVDB id for The IT Crowd. Set by Hikari on MediUX.
     url_poster: https://api.mediux.pro/assets/32752fac-cf24-40b8-a992-826d3f89df42
