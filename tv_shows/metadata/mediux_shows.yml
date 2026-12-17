@@ -438,33 +438,6 @@ metadata:
             url_poster: https://api.mediux.pro/assets/636edb5b-2c61-4ad1-9694-75df84975560
 
 
-  75853:  # TVDB id for Monty Python's Flying Circus. Set by cundallini on MediUX. https://mediux.pro/sets/30274
-    # url_poster: https://api.mediux.pro/assets/85eba34c-151e-4e36-bb6f-c9bd654ad9f2
-    url_background: https://api.mediux.pro/assets/720e0d2e-6003-4f52-ac2c-3a6aef4c26af
-    seasons:
-      1:
-        url_poster: https://api.mediux.pro/assets/40df42f3-6344-4251-b79b-f862f76f0ce4
-      2:
-        url_poster: https://api.mediux.pro/assets/aa42c200-d3eb-4b0d-b1ad-125df2040f51
-      3:
-        url_poster: https://api.mediux.pro/assets/ba57bd5a-c801-4e06-8096-49d9443301d6
-      4:
-        url_poster: https://api.mediux.pro/assets/26a31034-da73-47d7-9d3b-060576ef2c65
-  81848:  # TVDB id for Phineas and Ferb. Set by MiniZaki on MediUX. https://mediux.pro/sets/34211
-    url_poster: https://api.mediux.pro/assets/17037b0f-6a5e-45d1-b11d-850487d0dc4f
-    seasons:
-      0:
-        url_poster: https://api.mediux.pro/assets/c309d89d-7d71-483d-931f-dfac5258e28a
-      1:
-        url_poster: https://api.mediux.pro/assets/a48ce857-6e2d-4e5a-a695-3c9b328a5abb
-      2:
-        url_poster: https://api.mediux.pro/assets/8cad03fd-5713-4035-a962-9167a85e3ed4
-      3:
-        url_poster: https://api.mediux.pro/assets/cfa89a5b-59e9-4b92-8495-2af9ceb0cfec
-      4:
-        url_poster: https://api.mediux.pro/assets/cb413650-5765-4e48-a56d-2fc244da9492
-      5:
-        url_poster: https://api.mediux.pro/assets/a43183a4-8fdb-4042-b65c-87cd92112de4
   436457: # TVDB id for Pluribus. Set by tallinex on MediUX. https://mediux.pro/sets/36052
     url_poster: https://api.mediux.pro/assets/f3afa080-2a64-4819-abed-c71802d65ef7
     url_background: https://api.mediux.pro/assets/5a62fbd3-d022-4999-9563-44da518ef9c7
