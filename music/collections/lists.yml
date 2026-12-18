@@ -15,7 +15,7 @@ collections:
     template:
       name: smart_no_schedule
       poster: coll-vinyl
-    smart_filter:
+    plex_search:
       sort_by: album_artist.asc
       any:
         album_label:
@@ -29,7 +29,7 @@ collections:
     template:
       name: smart_no_schedule
       poster: coll-vinyl
-    smart_filter:
+    plex_search:
       sort_by: album_artist.asc
       album_label:
         - "vinyl"
@@ -57,7 +57,7 @@ collections:
     template:
       name: smart_no_schedule
       poster: coll-cd
-    smart_filter:
+    plex_search:
       sort_by: album_artist.asc
       any:
         album_label:
