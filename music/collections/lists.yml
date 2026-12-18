@@ -43,12 +43,11 @@ collections:
     template:
       name: smart_no_schedule
       poster: coll-cd
-    smart_filter:
+    plex_search:
       sort_by: album_artist.asc
-      album_label:
-        - <<smart_label>>
-      audio_codec:
-        - pcm
+      any:
+        audio_codec:
+          - "pcm"
 
   ### Digital store music collections
   "Digital Media":
@@ -76,12 +75,11 @@ collections:
       poster: coll-bandcamp
     item_label:
       - bandcamp
-    smart_filter:
+    plex_search:
       sort_by: album_artist.asc
-      album_label:
-        - <<smart_label>>
-      audio_codec:
-        - flac
+      any:
+        audio_codec:
+          - flac
 
   "iTunes Collection":
     summary: "Back before apple decided to rebrand the service, you used to be able to purchase music through iTunes"
