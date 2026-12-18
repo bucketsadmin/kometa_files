@@ -134,6 +134,18 @@ collections:
           - "Live"
         album_title:
           - "live"
+          - "concert"
+      all:
+        album_title.not:
+          - "concerto"
+          - "concerti"
+        album_title.is_not:
+          - "Other Lives"
+          - "Live and Learn"
+          - "Love Lives Again"
+          - "Live Like You Were Dying"
+          - "On the Corner Where You Live"
+          - "Those Who Tell the Truth Shall Die, Those Who Tell the Truth Shall Live Forever"
 
   "Lossless music Collection":
     summary: "Only the highest quality audio for the discerning listener"
