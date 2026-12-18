@@ -47,7 +47,7 @@ collections:
       album_label:
         - <<smart_label>>
       audio_codec:
-        - "pcm"
+        - pcm
 
   "Digital Media":
     summary: "Sometimes you just can't have all the physical toys"
@@ -72,10 +72,14 @@ collections:
     template:
       name: smart_no_schedule
       poster: coll-bandcamp
+    item_label:
+      - bandcamp
     smart_filter:
       sort_by: album_artist.asc
       album_label:
-        - "bandcamp"
+        - <<smart_label>>
+      audio_codec:
+        - flac
 
   "iTunes Collection":
     summary: "Back before apple decided to rebrand the service, you used to be able to purchase music through iTunes"
