@@ -7,6 +7,7 @@ external_templates:
   - repo: templates/collections.yml
 
 collections:
+  ### Physical media collections
   "📀Physical Media":
     summary: "A collection of albums where I own the physical disc, whether on vinyl or CD"
     sort_title: "__+Physical Media"
@@ -49,6 +50,7 @@ collections:
       audio_codec:
         - pcm
 
+  ### Digital store music collections
   "Digital Media":
     summary: "Sometimes you just can't have all the physical toys"
     sort_title: "__+Digital Media"
@@ -117,7 +119,7 @@ collections:
       album_label:
         - "steam"
 
-
+  ### General music collections
   "Musicals":
     summary: "Sometimes you can't watch a musical, other times you just want to sing along"
     builder_level: album
