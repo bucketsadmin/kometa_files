@@ -120,6 +120,20 @@ collections:
         - "steam"
 
   ### General music collections
+  "Lossless music Collection":
+    summary: "Only the highest quality audio for the discerning listener"
+    builder_level: album
+    template:
+      name: smart_no_schedule
+      poster: coll-lossless
+    item_label:
+      - lossless
+    smart_filter:
+      sort_by: album_artist.asc
+      audio_codec:
+        - flac
+        - pcm
+
   "Musicals":
     summary: "Sometimes you can't watch a musical, other times you just want to sing along"
     builder_level: album
