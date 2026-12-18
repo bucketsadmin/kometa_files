@@ -120,6 +120,23 @@ collections:
         - "steam"
 
   ### General music collections
+
+  "Live Albums":
+    summary: "Music should be enjoyed live, and live albums are the next best thing"
+    builder_level: album
+    template:
+      name: smart_no_schedule
+      poster: coll-live
+    smart_filter:
+      sort_by: album_artist.asc
+      any:
+        album_label:
+          - "live"
+        album_type:
+          - "Live"
+        album_title:
+          - "live"
+
   "Lossless music Collection":
     summary: "Only the highest quality audio for the discerning listener"
     builder_level: album
@@ -148,22 +165,7 @@ collections:
         album_genre:
           - "Musical"
 
-  "Live Albums":
-    summary: "Music should be enjoyed live, and live albums are the next best thing"
-    builder_level: album
-    template:
-      name: smart_no_schedule
-      poster: coll-live
-    smart_filter:
-      sort_by: album_artist.asc
-      any:
-        album_label:
-          - "live"
-        album_type:
-          - "Live"
-        album_title:
-          - "live"
-
+  ### special collections
   "🎄Christmas 🎄":
     summary: "It's the most wonderful time of the year..."
     builder_level: album
