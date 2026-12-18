@@ -143,7 +143,7 @@ collections:
       poster: coll-lossless
     item_label:
       - lossless
-    smart_filter:
+    plex_search:
       sort_by: album_artist.asc
       audio_codec:
         - flac
