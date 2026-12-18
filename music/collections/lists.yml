@@ -37,13 +37,17 @@ collections:
     summary: "The future is now old man!"
     sort_title: "__+Physical Media: CD"
     builder_level: album
+    item_label:
+      - cd
     template:
       name: smart_no_schedule
       poster: coll-cd
     smart_filter:
       sort_by: album_artist.asc
       album_label:
-        - "cd"
+        - <<smart_label>>
+      audio_codec:
+        - "pcm"
 
   "Digital Media":
     summary: "Sometimes you just can't have all the physical toys"
