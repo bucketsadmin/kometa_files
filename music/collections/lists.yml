@@ -38,16 +38,13 @@ collections:
     summary: "The future is now old man!"
     sort_title: "__+Physical Media: CD"
     builder_level: album
-    item_label:
-      - cd
     template:
       name: smart_no_schedule
       poster: coll-cd
-    plex_search:
+    smart_filter:
       sort_by: album_artist.asc
-      any:
-        audio_codec:
-          - "pcm"
+      album_label:
+        - "cd"
 
   ### Digital store music collections
   "Digital Media":
@@ -73,13 +70,10 @@ collections:
     template:
       name: smart_no_schedule
       poster: coll-bandcamp
-    item_label:
-      - bandcamp
-    plex_search:
+    smart_filter:
       sort_by: album_artist.asc
-      any:
-        audio_codec:
-          - flac
+      album_label:
+        - "bandcamp"
 
   "iTunes Collection":
     summary: "Back before apple decided to rebrand the service, you used to be able to purchase music through iTunes"
@@ -146,20 +140,6 @@ collections:
           - "Live Like You Were Dying"
           - "On the Corner Where You Live"
           - "Those Who Tell the Truth Shall Die, Those Who Tell the Truth Shall Live Forever"
-
-  "Lossless music Collection":
-    summary: "Only the highest quality audio for the discerning listener"
-    builder_level: album
-    template:
-      name: smart_no_schedule
-      poster: coll-lossless
-    item_label:
-      - lossless
-    plex_search:
-      sort_by: album_artist.asc
-      audio_codec:
-        - flac
-        - pcm
 
   "Musicals":
     summary: "Sometimes you can't watch a musical, other times you just want to sing along"
