@@ -109,6 +109,7 @@ templates:
       sort_title_name: <<collection_name>>
     sync_mode: sync
     name_mapping: <<poster>>
+    collection_order: release
     visible_library: false
     visible_shared: false
     visible_home: false
