@@ -134,7 +134,7 @@ collections:
           album_title.not:
             - "concerto"
             - "concerti"
-          album_title.is_not:
+          album_title.isnot:
             - "Other Lives"
             - "Live and Learn"
             - "Love Lives Again"
