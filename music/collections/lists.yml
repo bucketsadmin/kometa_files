@@ -37,9 +37,8 @@ collections:
       all:
         album_collection.isnot:
           - "🎄Christmas 🎄"
-        all:
-          album_label:
-            - "vinyl"
+        album_label:
+          - "vinyl"
 
   "CD Collection":
     summary: "The future is now old man!"
@@ -53,9 +52,8 @@ collections:
       all:
         album_collection.isnot:
           - "🎄Christmas 🎄"
-        all:
-          album_label:
-            - "cd"
+        album_label:
+          - "cd"
 
   ### Digital store music collections
   "Digital Media":
