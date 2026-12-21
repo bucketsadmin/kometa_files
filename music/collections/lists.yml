@@ -18,9 +18,12 @@ collections:
     plex_search:
       sort_by: album_artist.asc
       any:
-        album_label:
-          - "vinyl"
-          - "cd"
+        album_collection.isnot:
+          - "🎄Christmas 🎄"
+        any:
+          album_label:
+            - "vinyl"
+            - "cd"
 
   "Vinyl Collection":
     summary: "You spin me right round baby, right round"
@@ -31,8 +34,12 @@ collections:
       poster: coll-vinyl
     plex_search:
       sort_by: album_artist.asc
-      album_label:
-        - "vinyl"
+      all:
+        album_collection.isnot:
+          - "🎄Christmas 🎄"
+        all:
+          album_label:
+            - "vinyl"
 
   "CD Collection":
     summary: "The future is now old man!"
@@ -43,8 +50,12 @@ collections:
       poster: coll-cd
     smart_filter:
       sort_by: album_artist.asc
-      album_label:
-        - "cd"
+      all:
+        album_collection.isnot:
+          - "🎄Christmas 🎄"
+        all:
+          album_label:
+            - "cd"
 
   ### Digital store music collections
   "Digital Media":
