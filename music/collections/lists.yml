@@ -18,8 +18,8 @@ collections:
     plex_search:
       sort_by: album_artist.asc
       any:
-        album_collection.isnot:
-          - "🎄Christmas 🎄"
+        album_label.not:
+          - "christmas"
         any:
           album_label:
             - "vinyl"
@@ -35,8 +35,8 @@ collections:
     plex_search:
       sort_by: album_artist.asc
       all:
-        album_collection.isnot:
-          - "🎄Christmas 🎄"
+        album_label.not:
+          - "christmas"
         album_label:
           - "vinyl"
 
@@ -50,8 +50,8 @@ collections:
     smart_filter:
       sort_by: album_artist.asc
       all:
-        album_collection.isnot:
-          - "🎄Christmas 🎄"
+        album_label.not:
+          - "christmas"
         album_label:
           - "cd"
 
