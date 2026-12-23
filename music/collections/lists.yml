@@ -175,6 +175,8 @@ collections:
     delete_not_scheduled: true
     sort_title: "__++Christmas"
     name_mapping: coll-christmas
+    item_label:
+      - christmas
     plex_search:
       all:
         artist_title.not:
