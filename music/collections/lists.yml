@@ -183,6 +183,7 @@ collections:
           - "anathallo"
           - "miike snow"
           - "jon foreman"
+          - "foxhole"
         any:
           all:
             album_genre:
