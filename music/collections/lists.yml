@@ -180,6 +180,7 @@ collections:
         artist_title.not:
           - "anathallo"
           - "miike snow"
+          - "jon foreman"
         any:
           all:
             album_genre:
