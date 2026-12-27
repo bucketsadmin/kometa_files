@@ -167,11 +167,12 @@ templates:
 
   christmas_schedule:
     default:
-      level: ""
+      level: <<level>>
+      sort_title_name: <<collection_name>>
+    sort_title: 100_+<<level>>_<<sort_title_name>>
     schedule: range(11/25-01/05)
     visible_home: range(11/25-01/05)
     visible_shared: range(11/25-01/05)
     visible_library: range(11/25-01/05)
     delete_not_scheduled: true
-    sort_title: "__++Christmas"
     name_mapping: coll-christmas
