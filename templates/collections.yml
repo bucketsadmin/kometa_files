@@ -164,3 +164,14 @@ templates:
     visible_home: false
     #    schedule: monthly(16)
     delete_not_scheduled: false
+
+  christmas_schedule:
+    default:
+      level: ""
+    schedule: range(11/25-01/05)
+    visible_home: range(11/25-01/05)
+    visible_shared: range(11/25-01/05)
+    visible_library: range(11/25-01/05)
+    delete_not_scheduled: true
+    sort_title: "__++Christmas"
+    name_mapping: coll-christmas
