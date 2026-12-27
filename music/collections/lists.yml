@@ -185,16 +185,15 @@ collections:
           - "jon foreman"
           - "foxhole"
         any:
-          all:
-            album_genre:
-              - 'Christmas Music'
-              - 'Christmas Music/Close Harmony/Pop/Pop Rock'
-              - 'Christmas Music/Country'
-              - 'Christmas Music/Pop'
-              - 'Christmas Music/Pop/Pop Rock'
-              - 'Christmas Music/Rock'
-              - 'Christmas Music/Soul'
-              - 'Pop Christmas'
+          album_genre:
+            - 'Christmas Music'
+            - 'Christmas Music/Close Harmony/Pop/Pop Rock'
+            - 'Christmas Music/Country'
+            - 'Christmas Music/Pop'
+            - 'Christmas Music/Pop/Pop Rock'
+            - 'Christmas Music/Rock'
+            - 'Christmas Music/Soul'
+            - 'Pop Christmas'
           album_title:
             - "holiday"
             - "christmas"
