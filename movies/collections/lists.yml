@@ -522,6 +522,11 @@ collections:
       poster: coll-rankin
 
   "🎄Christmas 🎄":
+    template:
+      name: christmas_schedule
+      level: ""
+    summary: "Christmas time is here..."
+    sync_mode: append #(2!)
     plex_search:
       any:
         collection:
@@ -532,17 +537,6 @@ collections:
     floppy_list:
       - url: https://lists.jjsimpson.xyz/list/18
         sync_tags: false
-    summary: "Christmas time is here..."
-    sync_mode: append #(2!)
-#    collection_order: custom
-    schedule: range(11/25-01/07)
-    visible_home: range(11/25-01/07)
-    visible_shared: range(11/25-01/07)
-    delete_not_scheduled: true
-    sort_title: "__++Christmas"
-    template:
-      name: collection_no_schedule
-      poster: coll-christmas
 
   ################# Custom Collections
 
