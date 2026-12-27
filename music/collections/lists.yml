@@ -168,13 +168,10 @@ collections:
   ### special collections
   "🎄Christmas 🎄":
     summary: "It's the most wonderful time of the year..."
+    template:
+      name: christmas_schedule
+      level: ""
     builder_level: album
-    schedule: range(11/25-01/07)
-    visible_home: range(11/25-01/07)
-    visible_shared: range(11/25-01/07)
-    delete_not_scheduled: true
-    sort_title: "__++Christmas"
-    name_mapping: coll-christmas
     item_label:
       - christmas
     plex_search:
