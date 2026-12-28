@@ -17,7 +17,7 @@ collections:
       poster: coll-vinyl
     plex_search:
       sort_by: album_artist.asc
-      any:
+      all:
         album_label.not:
           - "christmas"
         any:
